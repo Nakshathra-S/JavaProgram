@@ -9,7 +9,7 @@ public class DescendingOrder {
 		
 		for(int i=0;i<arr.length;i++) {        //2
 			for(int j=i+1;j<arr.length;j++) {   //8
-				if(arr[i]<arr[j]) { 
+				if(arr[i]<arr[j]) {             //2<8
 					int temp = arr[j];
 					arr[j]=arr[i];
 					arr[i]=temp;	
